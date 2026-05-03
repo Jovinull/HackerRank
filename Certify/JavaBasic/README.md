@@ -18,8 +18,3 @@ cd <challenge_folder>
 javac <File>.java
 java <File>
 ```
-
-## Notes
-
-- All solutions written from scratch — no copy-paste from external sources.
-- Focus on concise, idiomatic Java leveraging native utility classes (`Arrays.equals`, `Scanner`, etc.).
